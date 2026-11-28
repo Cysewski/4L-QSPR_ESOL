@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# L1 feature cache (about 700 MB); L1_grouping.py recomputes it
+L1_results/L1_features_*.pkl

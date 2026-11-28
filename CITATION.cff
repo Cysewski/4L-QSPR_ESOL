@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "4L-QSPR: ESOL aqueous solubility (code, data and results)"
+authors:
+  - family-names: Cysewski
+    given-names: Piotr
+    email: piotr.cysewski@cm.umk.pl
+    affiliation: "Department of Physical Chemistry, Faculty of Pharmacy, Collegium Medicum in Bydgoszcz, Nicolaus Copernicus University in Toruń"
+repository-code: "https://github.com/Cysewski/4L-QSPR_ESOL"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Cysewski
+      given-names: Piotr
+  title: "Chemically Informed and Leakage-Aware QSPR Modeling: The 4L-QSPR Framework Applied to Aqueous Solubility Prediction"
+  journal: "Journal of Cheminformatics"
+  year: 2026

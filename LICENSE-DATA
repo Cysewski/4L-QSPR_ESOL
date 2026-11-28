@@ -1,0 +1,29 @@
+Data license
+
+Copyright (c) 2026 Piotr Cysewski
+
+The data and results in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This covers all files that are not program code, in particular:
+  - the input tables (L1_mol_curated.xlsx, L2_*.xlsx, L4_*.xlsx);
+  - the conformers and COSMO files in esol_structures/;
+  - the results (L1_results/, L3_ESOL_COSMOPaDEL_full.xlsx, L3_outer_folds_5x5.csv,
+    ESOL-COSMOPaDEL_w55_rep*_lgbm/, ESOL-final_COSMO-PaDEL_*/, external_QC.xlsx,
+    analysis_results/, figures/).
+The program code (*.py) and project.toml are licensed under the MIT License (file LICENSE).
+
+You may share and adapt the material for any purpose, including commercially, provided
+you give appropriate credit. Credit means citing:
+
+  P. Cysewski, Chemically Informed and Leakage-Aware QSPR Modeling: The 4L-QSPR
+  Framework Applied to Aqueous Solubility Prediction, Journal of Cheminformatics
+  (full reference after publication).
+
+and indicating if changes were made.
+
+Third-party data: experimental logS values and structures compiled from published
+sources remain subject to the terms of those sources; cite them as given in the paper.
+Proprietary software (COSMOtherm, COSMOconf, TURBOMOLE) and its parameter files are not
+included and are not covered by these licenses.
