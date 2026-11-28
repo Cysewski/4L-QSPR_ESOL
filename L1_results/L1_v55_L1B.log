@@ -1,0 +1,67 @@
+2026-11-25 14:02:11,956  INFO  Initialized L1B | code=v55 | representation=MorganFingerprintPlusRDKit8
+2026-11-25 14:02:11,956  INFO  Hybrid weights: FP=0.80 RDKit8=0.20 | RDKit8 metric=cosine
+2026-11-25 14:02:11,957  INFO  Deterministic mode: stable InChIKey ordering, identity tie-breaks, float64 distances, single-thread reductions
+2026-11-25 14:02:11,959  INFO  L1B DETERMINISTIC HYBRID FP+RDKIT8 TAXONOMY BUILDER v55_L1B
+2026-11-25 14:02:11,959  INFO  Python=3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]
+2026-11-25 14:02:12,102  INFO  Fine-partition self-test passed: groups=5 min=200 max=201 hash=15562fb3521c591f045e48e5a4ef199f77fd1beb83c8ccd935ad031c09166771
+2026-11-25 14:02:12,102  INFO  [1] Loading dataset: L1_mol_curated.xlsx
+2026-11-25 14:02:49,009  INFO  Rows selected by SUBSET: 342526
+2026-11-25 14:02:49,012  INFO  [MEMORY] Start: RSS=0.52 GB | Available=7.27 GB | Used=54.2%
+2026-11-25 14:02:49,980  INFO  InChIKey deduplication: no duplicates removed.
+2026-11-25 14:02:50,101  INFO  Deterministic internal order established by InChIKey and SMILES.
+2026-11-25 14:02:50,384  INFO  Generating Morgan fingerprints + RDKit8 descriptors for 342526 compounds (n_jobs=-1)...
+2026-11-25 14:08:34,332  INFO  Hybrid features ready: 342526 valid / 342526 total (343.9 s)
+2026-11-25 14:08:35,966  INFO  HASH fp_matrix=6ffad3d8e0c8cc4d935547cba709614ae11dd635b9dd56f830b214c3632785a8
+2026-11-25 14:08:36,014  INFO  HASH desc_matrix=abec90872cde22690058749b259647963362068580d3da799a8176bd5a92e22d
+2026-11-25 14:08:41,870  INFO  Hybrid features cached -> L1_results\L1_features_v55_L1B.pkl
+2026-11-25 14:08:42,083  INFO  Valid molecules: 342526 / 342526
+2026-11-25 14:08:43,935  INFO  [MEMORY] Before coarse clustering: RSS=1.32 GB | Available=6.52 GB | Used=59.0%
+2026-11-25 14:08:43,935  INFO  Selecting 500 deterministic coarse MaxMin representatives...
+2026-11-25 14:10:19,494  INFO    Deterministic hybrid MaxMin: 50/500 representatives selected...
+2026-11-25 14:11:55,078  INFO    Deterministic hybrid MaxMin: 100/500 representatives selected...
+2026-11-25 14:13:29,929  INFO    Deterministic hybrid MaxMin: 150/500 representatives selected...
+2026-11-25 14:15:03,069  INFO    Deterministic hybrid MaxMin: 200/500 representatives selected...
+2026-11-25 14:16:34,049  INFO    Deterministic hybrid MaxMin: 250/500 representatives selected...
+2026-11-25 14:18:05,375  INFO    Deterministic hybrid MaxMin: 300/500 representatives selected...
+2026-11-25 14:19:36,344  INFO    Deterministic hybrid MaxMin: 350/500 representatives selected...
+2026-11-25 14:21:07,276  INFO    Deterministic hybrid MaxMin: 400/500 representatives selected...
+2026-11-25 14:22:37,957  INFO    Deterministic hybrid MaxMin: 450/500 representatives selected...
+2026-11-25 14:24:12,112  INFO  HASH coarse_medoid_idx=37755d59c9d97ace768cf9161ec361f4e201126e73cb2f16f2a69bee1e382350
+2026-11-25 14:24:12,112  INFO  HASH coarse_medoid_ids=134086f9a252212abf05b3d69ff3905f1090707e8e8ab79c66da2d54c86c8fbf
+2026-11-25 14:24:12,112  INFO  Assigning molecules to identity-sorted coarse representatives...
+2026-11-25 14:27:56,183  INFO  HASH super_group_partition=30a5dd79851bda3b1c171d473921a1540b196d085c70f0d2624bd5b77d59abf5
+2026-11-25 14:27:56,183  INFO  Fine partitioning (max=250, min=5)...
+2026-11-25 14:28:34,825  INFO  HASH fine_group_partition=b42d0b549e51a23844fe6dc0f1fadff9fa8b8daf71fa26ed0b3610109dffdf1e
+2026-11-25 14:28:34,825  INFO  Building deterministic average-linkage HAC hierarchy on coarse representatives...
+2026-11-25 14:28:35,127  INFO  HASH hac_distance=9a7f3af9d44dbc58bde03fd6dc2eeeacf6b3fe75322c69bead81a15d4e8fb951
+2026-11-25 14:28:35,135  INFO  HASH hac_linkage=5b2a72699aabd1c5ccfdd3b9b38c268acd38bd552741a575576b906298ea6299
+2026-11-25 14:28:35,508  INFO  HASH hier_level_10=cffb3c26df987dbd2dd2f35a8653cdac1ee5b86b4eec524a6c7f15a828af0ec6 | groups=10
+2026-11-25 14:28:35,888  INFO  HASH hier_level_20=04efbab7c174a19e1273a62928d951b3da5981fe139bf8e137aa45cdcab492c3 | groups=20
+2026-11-25 14:28:36,275  INFO  HASH hier_level_50=85e2d1b477abec03f9ea292bb671e55fadaab3cf6a480f1fca5085e47f97abf4 | groups=50
+2026-11-25 14:28:36,673  INFO  HASH hier_level_100=2b8ce8a26128123724beee4bea61d78c9f354fefacdb804dca525d307f66d5b7 | groups=100
+2026-11-25 14:28:37,105  INFO  HASH hier_level_200=68c1defcd6756cb4e742958854ce9e4e228098417a8162b54cfd4dd4c18809e0 | groups=200
+2026-11-25 14:28:37,576  INFO  HASH hier_level_500=30a5dd79851bda3b1c171d473921a1540b196d085c70f0d2624bd5b77d59abf5 | groups=500
+2026-11-25 14:28:37,591  INFO  ============================================================
+2026-11-25 14:28:37,606  INFO  TAXONOMY SUMMARY
+2026-11-25 14:28:37,606  INFO    Valid molecules:      342526
+2026-11-25 14:28:37,611  INFO    super_group count:    500
+2026-11-25 14:28:37,611  INFO    fine_group count:     1663
+2026-11-25 14:28:37,611  INFO    fine_group sizes:     min=1 max=250 mean=206.0
+2026-11-25 14:28:37,624  INFO    fine percentiles:     P1=1.0 P5=45.1 median=228.0 P95=249.0
+2026-11-25 14:28:37,624  INFO    singleton groups:     26 (1.6%)
+2026-11-25 14:28:37,624  INFO    hier_level_10        groups=10
+2026-11-25 14:28:37,624  INFO    hier_level_100       groups=100
+2026-11-25 14:28:37,632  INFO    hier_level_20        groups=20
+2026-11-25 14:28:37,637  INFO    hier_level_200       groups=200
+2026-11-25 14:28:37,637  INFO    hier_level_50        groups=50
+2026-11-25 14:28:37,637  INFO    hier_level_500       groups=500
+2026-11-25 14:28:37,637  INFO  ============================================================
+2026-11-25 14:28:37,644  INFO  RUN SIGNATURE=474714f9d24a82ec0be6a9ea067b20ba2987605891ebd8c2702be5861f9b66cb
+2026-11-25 14:28:37,842  INFO  [MEMORY] End of build_hierarchical: RSS=1.32 GB | Available=6.24 GB | Used=60.7%
+2026-11-25 14:30:08,864  INFO  Hierarchical mapping -> L1_results\L1_v55_L1B_hierarchical_mapping.xlsx
+2026-11-25 14:30:08,864  INFO  RDKit8 scaler metadata -> L1_results\L1_v55_L1B_rdkit8_scaler.json
+2026-11-25 14:30:08,864  INFO  Determinism audit -> L1_results\L1_v55_L1B_determinism_audit.json
+2026-11-25 14:30:08,868  INFO  Run signature -> L1_results\L1_v55_L1B_run_signature.txt
+2026-11-25 14:30:32,781  INFO  Projection figure -> L1_results\L1_v55_L1B_projection.png
+2026-11-25 14:30:32,851  INFO  L1B COMPLETE -> L1_results
+2026-11-25 14:30:32,851  INFO  FINAL RUN SIGNATURE: 474714f9d24a82ec0be6a9ea067b20ba2987605891ebd8c2702be5861f9b66cb

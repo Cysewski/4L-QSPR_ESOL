@@ -1,0 +1,3510 @@
+=== RUN START 2026-11-26T04:07:38.185800 seed=1003 input=L3_ESOL_COSMOPaDEL_full.xlsx config=project.toml ===
+dir: ESOL-COSMOPaDEL_w55_rep3_lgbm
+---------------------
+GROUPING COLUMN : hier_level_100
+---------------------
+Total molecules : 1111
+Total groups    : 81
+Largest group   : 94
+Largest fraction: 0.085
+Singletons      : 10
+<3 members      : 16
+<5 members      : 28
+---------------------
+count    81.000000
+mean     13.716049
+std      15.591852
+min       1.000000
+25%       3.000000
+50%       9.000000
+75%      19.000000
+max      94.000000
+Name: count, dtype: float64
+---------------------
+hier_level_100
+87     1
+58     1
+15     1
+16     1
+60     1
+      ..
+44    39
+20    41
+6     41
+22    68
+69    94
+Name: count, Length: 81, dtype: int64
+---------------------
+Outer folds: L3_outer_folds_5x5.csv, column rep3; primary selection rule: 1se
+Metadata columns: ['SMILES', 'InChIKey', 'logS', 'hier_level_50', 'hier_level_100']
+Candidate descriptors in input: 639 (descriptor set: all)
+Checkpoint file: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+Existing folds: set()
+
+DOOIT2 Nested SGKF + Logging
+Outer groups: 81
+Outer test sizes: [224, 216, 231, 210, 230]
+[2K[2K  Screen: 639 input descriptors -> 626 after X-only filters -> 100 after fold-local top-100 model screen
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 100
+    Best inner MAE: 0.41243150012155727
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: nAtomP
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 99
+    Best inner MAE: 0.4050599720276232
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: nBondsD
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 98
+    Best inner MAE: 0.4124888301538988
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: nHBint2
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 97
+    Best inner MAE: 0.41063646027746975
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: nO
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 96
+    Best inner MAE: 0.41582205961571334
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1v
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 95
+    Best inner MAE: 0.4127430918426966
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: minHsOH
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 94
+    Best inner MAE: 0.41360372371967336
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLogP
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 93
+    Best inner MAE: 0.41381551665428734
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: E_mix
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 92
+    Best inner MAE: 0.4130313946298604
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SwHBa
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 91
+    Best inner MAE: 0.411357646486422
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC6
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 90
+    Best inner MAE: 0.40954216491878104
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6e
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 89
+    Best inner MAE: 0.41450586631142516
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC10
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 88
+    Best inner MAE: 0.41349519098042065
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC7
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 87
+    Best inner MAE: 0.4127192185383719
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxwHBa
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 86
+    Best inner MAE: 0.41131456745287936
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-23
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 85
+    Best inner MAE: 0.41575279345239446
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 84
+    Best inner MAE: 0.4114404186781317
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_water
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 83
+    Best inner MAE: 0.41175942099254426
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WTPT-2
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 82
+    Best inner MAE: 0.4143479385217628
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: ETA_Beta
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 81
+    Best inner MAE: 0.40998152025552026
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_HB_water
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 80
+    Best inner MAE: 0.41235035392755376
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC0p
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 79
+    Best inner MAE: 0.41334249991448124
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS2e
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 78
+    Best inner MAE: 0.41705471952299833
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS0m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 77
+    Best inner MAE: 0.41385065510869534
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SCH-7
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 76
+    Best inner MAE: 0.41213645635088647
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 75
+    Best inner MAE: 0.41264500719787167
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 74
+    Best inner MAE: 0.4113977771550358
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 73
+    Best inner MAE: 0.4073209296517144
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: ATS1m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 72
+    Best inner MAE: 0.4143508797546907
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5p
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 71
+    Best inner MAE: 0.4120252285759405
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpMax_Dt
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 70
+    Best inner MAE: 0.40836314211840885
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GGI4
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 69
+    Best inner MAE: 0.4121643087525647
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_E
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 68
+    Best inner MAE: 0.4101834136265455
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC1
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 67
+    Best inner MAE: 0.414429586782889
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS1p
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 66
+    Best inner MAE: 0.40882197125038844
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minsCH3
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 65
+    Best inner MAE: 0.41121789123155605
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC5s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 64
+    Best inner MAE: 0.40959960508866866
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MIC1
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 63
+    Best inner MAE: 0.409047425818247
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6c
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 62
+    Best inner MAE: 0.4136503037781963
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2e
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 61
+    Best inner MAE: 0.41223193594158336
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC6s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 60
+    Best inner MAE: 0.4133295334616848
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS5s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 59
+    Best inner MAE: 0.4145802759775249
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: ATS6m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 58
+    Best inner MAE: 0.4171852566462406
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_water_minus_hexane
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 57
+    Best inner MAE: 0.4161516689782645
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mu_compound
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 56
+    Best inner MAE: 0.4146460849293431
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS1i
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 55
+    Best inner MAE: 0.4119343809202651
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SP-5
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 54
+    Best inner MAE: 0.41075117961424
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1c
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 53
+    Best inner MAE: 0.4129455850906046
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Log10_pressure
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 52
+    Best inner MAE: 0.41218440519395283
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: MIC4
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 51
+    Best inner MAE: 0.41791962435092966
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int_hexane
+    Pruning: GATS2e
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 50
+    Best inner MAE: 0.414598833377406
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_vdW_wet_octanol_minus_hexane
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 49
+    Best inner MAE: 0.41326068155364576
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: HBD1
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 48
+    Best inner MAE: 0.4122967655441747
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_S
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 47
+    Best inner MAE: 0.4154941483104385
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: LipoaffinityIndex
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 46
+    Best inner MAE: 0.4140236226599885
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: MATS3s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 45
+    Best inner MAE: 0.41725765858269637
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6v
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 44
+    Best inner MAE: 0.4142695735178017
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Chemical_potential
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 43
+    Best inner MAE: 0.4161774613083953
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: BCUTp-1h
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 42
+    Best inner MAE: 0.41722658343438523
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS8i
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 41
+    Best inner MAE: 0.41821141069879497
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_vdW
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 40
+    Best inner MAE: 0.4230829925822692
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4v
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 39
+    Best inner MAE: 0.4186728168209705
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC2
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 38
+    Best inner MAE: 0.42009023983601057
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_BH
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 37
+    Best inner MAE: 0.41723688335169684
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MAXDN2
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 36
+    Best inner MAE: 0.4161387020454756
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-33
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 35
+    Best inner MAE: 0.42133698912978496
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS2s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 34
+    Best inner MAE: 0.41912742717116236
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC4c
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 33
+    Best inner MAE: 0.4216906893505463
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC1
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 32
+    Best inner MAE: 0.4201909299956013
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_int_wet_octanol_minus_water
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 31
+    Best inner MAE: 0.41574642392184713
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_wet_octanol_Chemical_potential
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 30
+    Best inner MAE: 0.4196670320677628
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 29
+    Best inner MAE: 0.4219098264804594
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: Hb_acc4
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 28
+    Best inner MAE: 0.4198951849220919
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ln_gamma_wet_octanol
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 27
+    Best inner MAE: 0.4183586402909549
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: GATS2c
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 26
+    Best inner MAE: 0.42252898118991683
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5m
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 25
+    Best inner MAE: 0.4207379721275205
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔLn_activity_water_minus_hexane
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 24
+    Best inner MAE: 0.42255710722506123
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-6
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 23
+    Best inner MAE: 0.42279897872688355
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_EtaP_F
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 22
+    Best inner MAE: 0.42024243971475894
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: bpol
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 21
+    Best inner MAE: 0.41902014616444233
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS1c
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 20
+    Best inner MAE: 0.42764584595667166
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_Dzs
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 19
+    Best inner MAE: 0.4197259065514229
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: CrippenLogP
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 18
+    Best inner MAE: 0.42561307355921607
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MIC3
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 17
+    Best inner MAE: 0.4288653956793638
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC3s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 16
+    Best inner MAE: 0.42907147915664523
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int_hexane
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 15
+    Best inner MAE: 0.42850057651849444
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 14
+    Best inner MAE: 0.4353636837582831
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SM1_Dze
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 13
+    Best inner MAE: 0.43920461426332413
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC4
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 12
+    Best inner MAE: 0.445440904067794
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC5s
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 11
+    Best inner MAE: 0.45369974833682997
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: sig5
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 10
+    Best inner MAE: 0.4497558474562459
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3i
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 9
+    Best inner MAE: 0.4508439517627142
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: XLogP
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 8
+    Best inner MAE: 0.4574552517863266
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Shape_Y
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 7
+    Best inner MAE: 0.458393497292033
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 6
+    Best inner MAE: 0.4629591672158757
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_hexane
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 5
+    Best inner MAE: 0.4744507115626835
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC4
+
+=== OUTER FOLD 1/5 ===
+  Feature count: 4
+    Best inner MAE: 0.4965513569136746
+    [min]  99 descriptors | inner MAE 0.4051 | outer MAE 0.4054  RMSE 0.5689  R2 0.9102
+    [1se]  12 descriptors | inner MAE 0.4454 | outer MAE 0.4475  RMSE 0.6230  R2 0.8924
+
+--- Fold 1 Final Result (primary rule: 1se; SE at minimum = 0.0441) ---
+    Selected features (12): ['H_int', 'sig3', 'sig5', 'ln_gamma_water', 'ΔH_MF_wet_octanol_minus_hexane', 'AATS3i', 'ATSC3c', 'ATSC5s', 'SpMAD_Dt', 'ETA_Shape_Y', 'ZMIC4', 'XLogP']
+    Final Outer MAE : 0.4475
+    Final Outer R²  : 0.8924
+Checkpoint saved: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+[2K[2K  Screen: 639 input descriptors -> 629 after X-only filters -> 100 after fold-local top-100 model screen
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 100
+    Best inner MAE: 0.38094132256773244
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC9
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 99
+    Best inner MAE: 0.38498476228632644
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: fragC
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 98
+    Best inner MAE: 0.3838032264344221
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC8
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 97
+    Best inner MAE: 0.3761791080777549
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC6
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 96
+    Best inner MAE: 0.38090877755762387
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minHBd
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 95
+    Best inner MAE: 0.3809347293581934
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 94
+    Best inner MAE: 0.37949352558059785
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: Hb_acc4
+    Pruning: SC-3
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 93
+    Best inner MAE: 0.3796531500598797
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Beta
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 92
+    Best inner MAE: 0.37645343154395433
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxaasC
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 91
+    Best inner MAE: 0.3762487584816918
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_E
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 90
+    Best inner MAE: 0.3787331279503239
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS2m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 89
+    Best inner MAE: 0.37544655799483834
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6e
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 88
+    Best inner MAE: 0.3747362439601156
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC0m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 87
+    Best inner MAE: 0.3772038346395977
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3v
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 86
+    Best inner MAE: 0.372816241795925
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2e
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 85
+    Best inner MAE: 0.38293395600811
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: SpMAD_Dt
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 84
+    Best inner MAE: 0.38244481416096365
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SP-5
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 83
+    Best inner MAE: 0.3837855993044683
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC0p
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 82
+    Best inner MAE: 0.381669921794593
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minaasC
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 81
+    Best inner MAE: 0.3819155277175261
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 80
+    Best inner MAE: 0.3803045785359408
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minsCH3
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 79
+    Best inner MAE: 0.3818658348311912
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MIC4
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 78
+    Best inner MAE: 0.3828540604241406
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: H_HB_water
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 77
+    Best inner MAE: 0.38497450743939743
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 76
+    Best inner MAE: 0.37931979739828525
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS6m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 75
+    Best inner MAE: 0.37899829871051544
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC1
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 74
+    Best inner MAE: 0.38148024176142237
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC5
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 73
+    Best inner MAE: 0.38457300011627654
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-2
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 72
+    Best inner MAE: 0.3822865993459212
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 71
+    Best inner MAE: 0.3852197948603676
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 70
+    Best inner MAE: 0.38022178484480273
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 69
+    Best inner MAE: 0.3814663762722781
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: sig4
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 68
+    Best inner MAE: 0.3821703369965547
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: ATS8m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 67
+    Best inner MAE: 0.38207565871355714
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxwHBa
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 66
+    Best inner MAE: 0.38233702230667727
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6v
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 65
+    Best inner MAE: 0.383348835463566
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MAXDN
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 64
+    Best inner MAE: 0.3813203545652935
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: ATS1m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 63
+    Best inner MAE: 0.38259096742305415
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS8i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 62
+    Best inner MAE: 0.3830229540993492
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: HBD1
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 61
+    Best inner MAE: 0.3803805564928844
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC0i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 60
+    Best inner MAE: 0.38784195982753433
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-33
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 59
+    Best inner MAE: 0.3848080556641283
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 58
+    Best inner MAE: 0.3902859187940062
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-6
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 57
+    Best inner MAE: 0.3878585353781611
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpMAD_DzZ
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 56
+    Best inner MAE: 0.39071035909817964
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC4
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 55
+    Best inner MAE: 0.3877069929230742
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_water_minus_hexane
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 54
+    Best inner MAE: 0.38882466629177453
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: LipoaffinityIndex
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 53
+    Best inner MAE: 0.3886995666059277
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_wet_octanol_Chemical_potential
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 52
+    Best inner MAE: 0.3906284804335419
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC4c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 51
+    Best inner MAE: 0.3895101954861256
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SCH-7
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 50
+    Best inner MAE: 0.39104724730530727
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 49
+    Best inner MAE: 0.39055771169427916
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: BCUTp-1h
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 48
+    Best inner MAE: 0.39180247263787166
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: MLFER_S
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 47
+    Best inner MAE: 0.38894999085055404
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: CIC5
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 46
+    Best inner MAE: 0.39090730797867423
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: GATS2s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 45
+    Best inner MAE: 0.39233065524760946
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: GATS2m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 44
+    Best inner MAE: 0.39689848112605464
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: sig3
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 43
+    Best inner MAE: 0.3971513711365426
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC4m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 42
+    Best inner MAE: 0.39134784887283103
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_vdW_wet_octanol_minus_hexane
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 41
+    Best inner MAE: 0.3895954223430347
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ETA_Shape_Y
+    Pruning: VR1_D
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 40
+    Best inner MAE: 0.3908963052101935
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ATS5m
+    Pruning: ATSC1p
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 39
+    Best inner MAE: 0.39522450902874573
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: GATS3s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 38
+    Best inner MAE: 0.3955238746008742
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: ΔLn_activity_water_minus_hexane
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 37
+    Best inner MAE: 0.39509459994793916
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_1_Chemical_potential
+    Pruning: ATSC6s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 36
+    Best inner MAE: 0.3934379256263672
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS2i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 35
+    Best inner MAE: 0.40025239990927425
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS4s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 34
+    Best inner MAE: 0.3970799550525696
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int_hexane
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 33
+    Best inner MAE: 0.39733925692689676
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ZMIC3
+    Pruning: AATS2s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 32
+    Best inner MAE: 0.39217465716018673
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE1_Dzv
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 31
+    Best inner MAE: 0.3965718838574175
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS8v
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 30
+    Best inner MAE: 0.39611646576583925
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC5s
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 29
+    Best inner MAE: 0.39867467531682027
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: CrippenLogP
+    Pruning: ALogP
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 28
+    Best inner MAE: 0.3994664250900558
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: XLogP
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 27
+    Best inner MAE: 0.4037545402658228
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_int_wet_octanol_minus_water
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 26
+    Best inner MAE: 0.4100724546433087
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_Dzs
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 25
+    Best inner MAE: 0.40881399523051437
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 24
+    Best inner MAE: 0.408583311789562
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC1
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 23
+    Best inner MAE: 0.40632578779170636
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Chemical_potential
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 22
+    Best inner MAE: 0.406509704865733
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ln_gamma_wet_octanol
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 21
+    Best inner MAE: 0.40715413011699797
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_EtaP_F
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 20
+    Best inner MAE: 0.4035089244600577
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5m
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 19
+    Best inner MAE: 0.41073565314233845
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC3i
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 18
+    Best inner MAE: 0.4103535754123987
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC2
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 17
+    Best inner MAE: 0.40877907226986604
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: Hb_acc4
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 16
+    Best inner MAE: 0.41509670366053186
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_1_Chemical_potential
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 15
+    Best inner MAE: 0.41388251904535145
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Log10_pressure
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 14
+    Best inner MAE: 0.4152536120331492
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: MATS4p
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 13
+    Best inner MAE: 0.4157453433728842
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: ZMIC3
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 12
+    Best inner MAE: 0.4179319514938141
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_vdW
+    Pruning: ETA_Shape_Y
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 11
+    Best inner MAE: 0.42316039497409236
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mu_compound
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 10
+    Best inner MAE: 0.43381057477097595
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS4c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 9
+    Best inner MAE: 0.451759267060977
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig5
+    Pruning: CrippenLogP
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 8
+    Best inner MAE: 0.4670334428710238
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: MATS1e
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 7
+    Best inner MAE: 0.4731578299286548
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC3c
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 6
+    Best inner MAE: 0.4888653265916015
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig5
+    Pruning: ΔH_MF_wet_octanol_minus_hexane
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 5
+    Best inner MAE: 0.48123099879073633
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig5
+    Pruning: H_vdW
+
+=== OUTER FOLD 2/5 ===
+  Feature count: 4
+    Best inner MAE: 0.5190088295178887
+    [min]  86 descriptors | inner MAE 0.3728 | outer MAE 0.5257  RMSE 0.8020  R2 0.8341
+    [1se]  32 descriptors | inner MAE 0.3922 | outer MAE 0.5403  RMSE 0.7903  R2 0.8389
+
+--- Fold 2 Final Result (primary rule: 1se; SE at minimum = 0.0226) ---
+    Selected features (32): ['mu_compound', 'H_vdW', 'sig5', 'Hb_acc4', 'ln_gamma_water', 'ln_gamma_wet_octanol', 'H_MF_wet_octanol', 'ΔH_int_wet_octanol_minus_water', 'ΔH_MF_wet_octanol_minus_hexane', 'solute_pure_1_Chemical_potential', 'solute_pure_2_Chemical_potential', 'solute_pure_2_Log10_pressure', 'ALogP', 'ATS5m', 'AATS8v', 'ATSC3c', 'ATSC3i', 'AATSC5s', 'MATS1e', 'MATS4p', 'GATS2c', 'GATS4c', 'VE1_Dzv', 'VE3_Dzs', 'CrippenLogP', 'ETA_Shape_Y', 'ETA_EtaP_F', 'IC2', 'ZMIC1', 'ZMIC3', 'piPC4', 'XLogP']
+    Final Outer MAE : 0.5403
+    Final Outer R²  : 0.8389
+Checkpoint saved: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+[2K[2K  Screen: 639 input descriptors -> 616 after X-only filters -> 100 after fold-local top-100 model screen
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 100
+    Best inner MAE: 0.4198428868319421
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC9
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 99
+    Best inner MAE: 0.42014590683919684
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC10
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 98
+    Best inner MAE: 0.41661703880850615
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minssNH
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 97
+    Best inner MAE: 0.41679479274786957
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLogP
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 96
+    Best inner MAE: 0.4166050872152903
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5p
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 95
+    Best inner MAE: 0.41496728159848356
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC1
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 94
+    Best inner MAE: 0.41543173209038825
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SCH-7
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 93
+    Best inner MAE: 0.4162119471965015
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 92
+    Best inner MAE: 0.4157347688369277
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEN-33
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 91
+    Best inner MAE: 0.4213974372379987
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SHsOH
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 90
+    Best inner MAE: 0.4141776881221706
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS1m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 89
+    Best inner MAE: 0.41324451476646573
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS1i
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 88
+    Best inner MAE: 0.413773414514457
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: SP-5
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 87
+    Best inner MAE: 0.41559993898003483
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4v
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 86
+    Best inner MAE: 0.4146171460684425
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC0
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 85
+    Best inner MAE: 0.4151421674738083
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS2e
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 84
+    Best inner MAE: 0.42247013112260373
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WPATH
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 83
+    Best inner MAE: 0.41424434645003294
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxHBa
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 82
+    Best inner MAE: 0.41663744456631463
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 81
+    Best inner MAE: 0.4185084230339547
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC8s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 80
+    Best inner MAE: 0.4230196108824902
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS2p
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 79
+    Best inner MAE: 0.41487895220891613
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC7
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 78
+    Best inner MAE: 0.42028294647800984
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_wet_octanol_Chemical_potential
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 77
+    Best inner MAE: 0.4159565492424147
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS6m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 76
+    Best inner MAE: 0.4156259965794463
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: GATS1m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 75
+    Best inner MAE: 0.4175736949790634
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1p
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 74
+    Best inner MAE: 0.4177551419805834
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VC-5
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 73
+    Best inner MAE: 0.4132676362042371
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS2v
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 72
+    Best inner MAE: 0.40857143149719255
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_water
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 71
+    Best inner MAE: 0.4170976041538479
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6v
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 70
+    Best inner MAE: 0.41497354183367025
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5v
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 69
+    Best inner MAE: 0.4177772567637987
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WTPT-2
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 68
+    Best inner MAE: 0.41588013809841473
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1e
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 67
+    Best inner MAE: 0.41442129904644404
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2e
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 66
+    Best inner MAE: 0.4149176980504541
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC7c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 65
+    Best inner MAE: 0.42010950025342825
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpAbs_DzZ
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 64
+    Best inner MAE: 0.4205717593092223
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzs
+    Pruning: mindO
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 63
+    Best inner MAE: 0.41815552351341956
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2e
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 62
+    Best inner MAE: 0.41707699796527453
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 61
+    Best inner MAE: 0.41571917146398113
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: solute_pure_1_Chemical_potential
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 60
+    Best inner MAE: 0.4192671220236589
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3v
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 59
+    Best inner MAE: 0.41879986552108406
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_water_minus_hexane
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 58
+    Best inner MAE: 0.4176562663288552
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: sig4
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 57
+    Best inner MAE: 0.4177267502752826
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS8m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 56
+    Best inner MAE: 0.4208639726389494
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mu_compound
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 55
+    Best inner MAE: 0.41536573489928524
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: BCUTp-1h
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 54
+    Best inner MAE: 0.4175644201798978
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_BH
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 53
+    Best inner MAE: 0.4169419420463142
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ln_gamma_wet_octanol
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 52
+    Best inner MAE: 0.41305020904036
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 51
+    Best inner MAE: 0.41781165147507826
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 50
+    Best inner MAE: 0.4197367476352227
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_E
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 49
+    Best inner MAE: 0.4147415261935181
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3i
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 48
+    Best inner MAE: 0.42284670846203454
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_int_wet_octanol_minus_water
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 47
+    Best inner MAE: 0.4172569376331919
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC4c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 46
+    Best inner MAE: 0.4101573355671566
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxwHBa
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 45
+    Best inner MAE: 0.41636477406453365
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: LipoaffinityIndex
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 44
+    Best inner MAE: 0.4128962036987893
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_D
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 43
+    Best inner MAE: 0.41161690673706675
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC0p
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 42
+    Best inner MAE: 0.4132257865068
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS3s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 41
+    Best inner MAE: 0.4114355966986872
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_Dzs
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 40
+    Best inner MAE: 0.40623580294743966
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS3c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 39
+    Best inner MAE: 0.4108483568122576
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 38
+    Best inner MAE: 0.41034832606939065
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔLn_activity_water_minus_hexane
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 37
+    Best inner MAE: 0.41106844239911206
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS4e
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 36
+    Best inner MAE: 0.41263999560449094
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: HBA4
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 35
+    Best inner MAE: 0.42124909120499915
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int_hexane
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 34
+    Best inner MAE: 0.42162723238900307
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: Hb_acc4
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 33
+    Best inner MAE: 0.4211492232649798
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC5m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 32
+    Best inner MAE: 0.4205329771640358
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC4m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 31
+    Best inner MAE: 0.4151658995434919
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 30
+    Best inner MAE: 0.4189964690062362
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_vdW_wet_octanol_minus_hexane
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 29
+    Best inner MAE: 0.4150491916671157
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: bpol
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 28
+    Best inner MAE: 0.4186170789474506
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VR2_Dzp
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 27
+    Best inner MAE: 0.41971419598163934
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: CrippenLogP
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 26
+    Best inner MAE: 0.4196291506546192
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpMAD_Dt
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 25
+    Best inner MAE: 0.43794419275680907
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS5p
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 24
+    Best inner MAE: 0.44224499500534614
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC1
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 23
+    Best inner MAE: 0.4486823701878273
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 22
+    Best inner MAE: 0.45189628345427574
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 21
+    Best inner MAE: 0.4527979046260523
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS4c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 20
+    Best inner MAE: 0.4467084977885645
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: XLogP
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 19
+    Best inner MAE: 0.4431047379356551
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-33
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 18
+    Best inner MAE: 0.4444973673685742
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Chemical_potential
+    Pruning: AATS4m
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 17
+    Best inner MAE: 0.4423099332910217
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: sig5
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 16
+    Best inner MAE: 0.4461998082329933
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_Dzp
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 15
+    Best inner MAE: 0.4464801381081002
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_hexane
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 14
+    Best inner MAE: 0.4534045997678115
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Chemical_potential
+    Pruning: HBD1
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 13
+    Best inner MAE: 0.45820682322577644
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: H_int
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 12
+    Best inner MAE: 0.4565900992937564
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: VP-6
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 11
+    Best inner MAE: 0.4704610064813124
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: AATSC3s
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 10
+    Best inner MAE: 0.47124881551092146
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: ZMIC4
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 9
+    Best inner MAE: 0.4890085845348961
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_vdW
+    Pruning: ΔH_glt_wet_octanol_minus_water
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 8
+    Best inner MAE: 0.4903224014614119
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_vdW
+    Pruning: solute_pure_2_Chemical_potential
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 7
+    Best inner MAE: 0.5099455718981855
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: ETA_Shape_Y
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 6
+    Best inner MAE: 0.5123418902958038
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: ATSC3c
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 5
+    Best inner MAE: 0.51488138871285
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: piPC4
+
+=== OUTER FOLD 3/5 ===
+  Feature count: 4
+    Best inner MAE: 0.6003339403610881
+    [min]  40 descriptors | inner MAE 0.4062 | outer MAE 0.4633  RMSE 0.6314  R2 0.9264
+    [1se]  29 descriptors | inner MAE 0.4150 | outer MAE 0.4502  RMSE 0.6389  R2 0.9246
+
+--- Fold 3 Final Result (primary rule: 1se; SE at minimum = 0.0090) ---
+    Selected features (29): ['HBD1', 'H_int', 'H_vdW', 'sig3', 'sig5', 'ln_gamma_water', 'ΔH_MF_wet_octanol_minus_hexane', 'ΔH_glt_wet_octanol_minus_water', 'solute_pure_2_Chemical_potential', 'ATS5m', 'AATS4m', 'ATSC3c', 'ATSC1e', 'AATSC3s', 'GATS4c', 'GATS5p', 'GATS2s', 'VE3_Dzp', 'VR2_Dzp', 'bpol', 'VP-6', 'CrippenLogP', 'SpMAD_Dt', 'ETA_Shape_Y', 'ZMIC1', 'ZMIC4', 'MDEC-33', 'piPC4', 'XLogP']
+    Final Outer MAE : 0.4502
+    Final Outer R²  : 0.9246
+Checkpoint saved: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+[2K[2K  Screen: 639 input descriptors -> 621 after X-only filters -> 100 after fold-local top-100 model screen
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 100
+    Best inner MAE: 0.43224682649607743
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: nBondsD
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 99
+    Best inner MAE: 0.43480312291991635
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minHsOH
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 98
+    Best inner MAE: 0.43626188156292406
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC10
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 97
+    Best inner MAE: 0.43173732805346315
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLogP
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 96
+    Best inner MAE: 0.4341543982937842
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC8
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 95
+    Best inner MAE: 0.4340353993467856
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS0i
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 94
+    Best inner MAE: 0.43375832936435654
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC0m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 93
+    Best inner MAE: 0.4324265728987049
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: AATS3i
+    Pruning: VC-5
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 92
+    Best inner MAE: 0.4367487932962702
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minHBa
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 91
+    Best inner MAE: 0.4327586011893767
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC6
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 90
+    Best inner MAE: 0.4320484181968426
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Eta_B
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 89
+    Best inner MAE: 0.4247394301576062
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: apol
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 88
+    Best inner MAE: 0.4315285998087514
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GGI4
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 87
+    Best inner MAE: 0.42860579947545435
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MIC1
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 86
+    Best inner MAE: 0.43056430866878026
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SM1_DzZ
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 85
+    Best inner MAE: 0.4334373185747121
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SM1_Dzv
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 84
+    Best inner MAE: 0.43535812773714816
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ZMIC3
+    Pruning: SpMax_Dt
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 83
+    Best inner MAE: 0.4296834589323198
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS2e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 82
+    Best inner MAE: 0.43122584967248195
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS1s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 81
+    Best inner MAE: 0.42644083190670673
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS6s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 80
+    Best inner MAE: 0.4321918756011831
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS1m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 79
+    Best inner MAE: 0.42945087276621685
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: TIC0
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 78
+    Best inner MAE: 0.432891910742066
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpMAD_DzZ
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 77
+    Best inner MAE: 0.42868924253142404
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS7s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 76
+    Best inner MAE: 0.429103200959139
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 75
+    Best inner MAE: 0.43198456502611465
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC5
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 74
+    Best inner MAE: 0.43128920084439026
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-12
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 73
+    Best inner MAE: 0.4300705347599736
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 72
+    Best inner MAE: 0.4325036438819198
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SP-5
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 71
+    Best inner MAE: 0.43174491596808007
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC1
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 70
+    Best inner MAE: 0.43092343067801486
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS8v
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 69
+    Best inner MAE: 0.43016736139205103
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC0p
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 68
+    Best inner MAE: 0.4302194420902081
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 67
+    Best inner MAE: 0.42611912840908145
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 66
+    Best inner MAE: 0.42488585134974255
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ZMIC1
+    Pruning: minsCH3
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 65
+    Best inner MAE: 0.43142378430788186
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: H_int
+    Pruning: piPC7
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 64
+    Best inner MAE: 0.4277549256462039
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_water
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 63
+    Best inner MAE: 0.42261885493622325
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mindO
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 62
+    Best inner MAE: 0.42819886207168295
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: Hb_acc2
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 61
+    Best inner MAE: 0.4248649852035617
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WTPT-2
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 60
+    Best inner MAE: 0.4277997597200369
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Chemical_potential
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 59
+    Best inner MAE: 0.42654400542485704
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 58
+    Best inner MAE: 0.4259602256459046
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS1p
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 57
+    Best inner MAE: 0.4311020579601317
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS8c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 56
+    Best inner MAE: 0.42910766002305706
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 55
+    Best inner MAE: 0.4273743310193751
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MAXDN2
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 54
+    Best inner MAE: 0.4264743775893908
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: HBD1
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 53
+    Best inner MAE: 0.4302479367546962
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VR1_Dt
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 52
+    Best inner MAE: 0.4264539243629511
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 51
+    Best inner MAE: 0.4265829011194579
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VR2_Dzv
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 50
+    Best inner MAE: 0.42716149386960567
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mu_compound
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 49
+    Best inner MAE: 0.42568481106777667
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC6s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 48
+    Best inner MAE: 0.42509561164302956
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_1_Chemical_potential
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 47
+    Best inner MAE: 0.427953335704257
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: IC3
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 46
+    Best inner MAE: 0.42527561791786095
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MLFER_E
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 45
+    Best inner MAE: 0.42364499940451794
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: MLFER_S
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 44
+    Best inner MAE: 0.4311589847666976
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: GATS2m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 43
+    Best inner MAE: 0.43176088398696827
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS6m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 42
+    Best inner MAE: 0.43002985101119345
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_int_wet_octanol_minus_water
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 41
+    Best inner MAE: 0.4314130256446115
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 40
+    Best inner MAE: 0.42923274762495844
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: XLogP
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 39
+    Best inner MAE: 0.42159206698097296
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3i
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 38
+    Best inner MAE: 0.42897274761091375
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int_hexane
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 37
+    Best inner MAE: 0.4280375347718455
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS1e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 36
+    Best inner MAE: 0.42676852446476
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC3c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 35
+    Best inner MAE: 0.4325543223625083
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_hexane
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 34
+    Best inner MAE: 0.43168877475994133
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: Hb_acc4
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 33
+    Best inner MAE: 0.42815761557896886
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxwHBa
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 32
+    Best inner MAE: 0.4338429271500288
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: ATSC5m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 31
+    Best inner MAE: 0.43476719481992054
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: GATS3s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 30
+    Best inner MAE: 0.4327674692747393
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: BCUTp-1h
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 29
+    Best inner MAE: 0.43605472182549665
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS2s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 28
+    Best inner MAE: 0.4412544492356252
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-33
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 27
+    Best inner MAE: 0.44054554440196414
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: bpol
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 26
+    Best inner MAE: 0.43897255508578814
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 25
+    Best inner MAE: 0.4369817147237787
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: AATSC1m
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 24
+    Best inner MAE: 0.4384027504410634
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: GATS5s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 23
+    Best inner MAE: 0.4424734239496647
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: ΔLn_activity_water_minus_hexane
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 22
+    Best inner MAE: 0.4450873736834913
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-6
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 21
+    Best inner MAE: 0.45098123187242367
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: CrippenLogP
+    Pruning: ATSC4c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 20
+    Best inner MAE: 0.44813100325629235
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: sig5
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 19
+    Best inner MAE: 0.45642205517054907
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: VE3_Dzv
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 18
+    Best inner MAE: 0.4521972004403033
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: piPC4
+    Pruning: MATS3s
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 17
+    Best inner MAE: 0.458468774844648
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_wet_octanol_Chemical_potential
+    Pruning: GATS4e
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 16
+    Best inner MAE: 0.4640409265116901
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: sig3
+    Pruning: ΔH_vdW_wet_octanol_minus_hexane
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 15
+    Best inner MAE: 0.4582773089525044
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC3
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 14
+    Best inner MAE: 0.46208609121004623
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_vdW
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 13
+    Best inner MAE: 0.4605353428647368
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 12
+    Best inner MAE: 0.4658911963547323
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: CrippenLogP
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 11
+    Best inner MAE: 0.48217517696837353
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC1
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 10
+    Best inner MAE: 0.4817581484811421
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SM1_Dzi
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 9
+    Best inner MAE: 0.4879901881083727
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ln_gamma_wet_octanol
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 8
+    Best inner MAE: 0.4890866511299165
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Shape_Y
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 7
+    Best inner MAE: 0.4899392419458672
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS3c
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 6
+    Best inner MAE: 0.5028427246309521
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC4
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 5
+    Best inner MAE: 0.5349704487258797
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC0
+
+=== OUTER FOLD 4/5 ===
+  Feature count: 4
+    Best inner MAE: 0.5932574460265315
+    [min]  39 descriptors | inner MAE 0.4216 | outer MAE 0.3457  RMSE 0.4936  R2 0.9451
+    [1se]  30 descriptors | inner MAE 0.4328 | outer MAE 0.3473  RMSE 0.5035  R2 0.9429
+
+--- Fold 4 Final Result (primary rule: 1se; SE at minimum = 0.0130) ---
+    Selected features (30): ['H_vdW', 'sig3', 'sig5', 'ln_gamma_water', 'ln_gamma_wet_octanol', 'ΔH_MF_water_minus_hexane', 'ΔH_vdW_wet_octanol_minus_hexane', 'ΔLn_activity_water_minus_hexane', 'solute_wet_octanol_Chemical_potential', 'AATS2s', 'ATSC4c', 'AATSC1m', 'MATS3c', 'MATS3s', 'GATS2c', 'GATS4e', 'GATS2s', 'GATS5s', 'VE3_Dzv', 'SM1_Dzi', 'BCUTp-1h', 'bpol', 'VP-6', 'CrippenLogP', 'ETA_Shape_Y', 'ZMIC0', 'ZMIC1', 'ZMIC3', 'MDEC-33', 'piPC4']
+    Final Outer MAE : 0.3473
+    Final Outer R²  : 0.9429
+Checkpoint saved: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+[2K[2K  Screen: 639 input descriptors -> 617 after X-only filters -> 100 after fold-local top-100 model screen
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 100
+    Best inner MAE: 0.4347055424174754
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: nFG12Ring
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 99
+    Best inner MAE: 0.4380217998511662
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC10
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 98
+    Best inner MAE: 0.4406963265726023
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WPATH
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 97
+    Best inner MAE: 0.43744628509241756
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC6
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 96
+    Best inner MAE: 0.4349390692093801
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MPC9
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 95
+    Best inner MAE: 0.4337222572871705
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GGI8
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 94
+    Best inner MAE: 0.4324856993172347
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: maxssCH2
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 93
+    Best inner MAE: 0.4371793103708802
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC8
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 92
+    Best inner MAE: 0.4315645962008446
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 91
+    Best inner MAE: 0.43306260006763064
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minHsOH
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 90
+    Best inner MAE: 0.43714901058504413
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS6m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 89
+    Best inner MAE: 0.4310516057887547
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: E_mix
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 88
+    Best inner MAE: 0.43342945451635206
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC1
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 87
+    Best inner MAE: 0.4364743664669266
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpAbs_DzZ
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 86
+    Best inner MAE: 0.43295144847052114
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS2m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 85
+    Best inner MAE: 0.4354673576431697
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS1p
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 84
+    Best inner MAE: 0.43790947744035796
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_vdW
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 83
+    Best inner MAE: 0.4342216023355468
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SP-5
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 82
+    Best inner MAE: 0.4343029936786924
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: WTPT-2
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 81
+    Best inner MAE: 0.43738004789047347
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-23
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 80
+    Best inner MAE: 0.4396558810939912
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS2e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 79
+    Best inner MAE: 0.4373262955501641
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 78
+    Best inner MAE: 0.42774465667299555
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Beta
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 77
+    Best inner MAE: 0.4341391055722231
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: VE3_Dzv
+    Pruning: mindO
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 76
+    Best inner MAE: 0.43380409507806206
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC0m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 75
+    Best inner MAE: 0.4404675921154386
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC8e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 74
+    Best inner MAE: 0.4385672523135128
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SHBa
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 73
+    Best inner MAE: 0.44000897496046865
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 72
+    Best inner MAE: 0.43751972381674953
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS7i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 71
+    Best inner MAE: 0.4393942194426941
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: GATS4e
+    Pruning: ATSC0i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 70
+    Best inner MAE: 0.4390410908779248
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_wet_octanol_minus_water
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 69
+    Best inner MAE: 0.4378898317464557
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS0p
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 68
+    Best inner MAE: 0.4420977990695964
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC1c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 67
+    Best inner MAE: 0.44050641969434295
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 66
+    Best inner MAE: 0.4448318313064913
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: log10_p
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 65
+    Best inner MAE: 0.44640518108453997
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: SpMAD_Dt
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 64
+    Best inner MAE: 0.4404280162564018
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: Hb_acc4
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 63
+    Best inner MAE: 0.43795687694828733
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 62
+    Best inner MAE: 0.4385778992333919
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS8v
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 61
+    Best inner MAE: 0.43581057251794464
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS3p
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 60
+    Best inner MAE: 0.4373995770519262
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: maxwHBa
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 59
+    Best inner MAE: 0.44157887134614854
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS6m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 58
+    Best inner MAE: 0.4412380400667418
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_MF_water_minus_hexane
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 57
+    Best inner MAE: 0.4413235328599723
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: AATS6v
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 56
+    Best inner MAE: 0.44641522478663304
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: H_int_hexane
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 55
+    Best inner MAE: 0.4406961214899063
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS5e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 54
+    Best inner MAE: 0.4366910953025225
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS1i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 53
+    Best inner MAE: 0.43727237510063277
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_wet_octanol
+    Pruning: GATS1e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 52
+    Best inner MAE: 0.4402142496792366
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS1i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 51
+    Best inner MAE: 0.4355734132730691
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: BCUTp-1h
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 50
+    Best inner MAE: 0.43636236531021644
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 49
+    Best inner MAE: 0.4352347275757803
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 48
+    Best inner MAE: 0.4390284484057074
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-6
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 47
+    Best inner MAE: 0.4352080101573221
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: XLogP
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 46
+    Best inner MAE: 0.44211011035543
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_D
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 45
+    Best inner MAE: 0.436956851269
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: GATS4e
+    Pruning: ATS1m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 44
+    Best inner MAE: 0.4329990091793005
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC7
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 43
+    Best inner MAE: 0.4355210987089946
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ETA_Shape_Y
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 42
+    Best inner MAE: 0.4431643087612322
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ΔH_vdW_wet_octanol_minus_hexane
+    Pruning: GATS8i
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 41
+    Best inner MAE: 0.442023127349659
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MATS3c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 40
+    Best inner MAE: 0.43926073953721834
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: mu_compound
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 39
+    Best inner MAE: 0.43509631600724796
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔLn_activity_water_minus_hexane
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 38
+    Best inner MAE: 0.43758255720256467
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC2e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 37
+    Best inner MAE: 0.4378037455079604
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2s
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 36
+    Best inner MAE: 0.43307549785977695
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS8m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 35
+    Best inner MAE: 0.43321553095429793
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: MDEC-33
+    Pruning: HBD1
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 34
+    Best inner MAE: 0.43086418650326036
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATS4p
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 33
+    Best inner MAE: 0.43632333344188035
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: MDEC-33
+    Pruning: MATS2s
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 32
+    Best inner MAE: 0.4345618784206643
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: MDEC-33
+    Pruning: sig3
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 31
+    Best inner MAE: 0.4329972151036483
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC1
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 30
+    Best inner MAE: 0.4343029426635439
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC3c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 29
+    Best inner MAE: 0.4298289390617912
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: maxHBa
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 28
+    Best inner MAE: 0.43302281853848396
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: ΔH_MF_wet_octanol_minus_hexane
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 27
+    Best inner MAE: 0.43291312654683706
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VE3_Dzv
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 26
+    Best inner MAE: 0.43133473924482196
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC3v
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 25
+    Best inner MAE: 0.42802561075185286
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: minwHBa
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 24
+    Best inner MAE: 0.4261679710535002
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS4e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 23
+    Best inner MAE: 0.4279678704544856
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: GATS2m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 22
+    Best inner MAE: 0.4347132504197305
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: MDEC-33
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 21
+    Best inner MAE: 0.4284147770049157
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_int_wet_octanol_minus_water
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 20
+    Best inner MAE: 0.4336369045534929
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: AATSC5s
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 19
+    Best inner MAE: 0.43490403001175487
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: GATS2c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 18
+    Best inner MAE: 0.4378369199785196
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ZMIC4
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 17
+    Best inner MAE: 0.44268390699495874
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ln_gamma_wet_octanol
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 16
+    Best inner MAE: 0.4394728262549257
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ΔH_vdW_wet_octanol_minus_hexane
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 15
+    Best inner MAE: 0.4472191411836512
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: MATS1c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 14
+    Best inner MAE: 0.4401636663250567
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: solute_wet_octanol_Chemical_potential
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 13
+    Best inner MAE: 0.44685945334520477
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: LipoaffinityIndex
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 12
+    Best inner MAE: 0.448586240518147
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: VP-3
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 11
+    Best inner MAE: 0.46243277690883444
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC3e
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 10
+    Best inner MAE: 0.46437144328691043
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: piPC4
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 9
+    Best inner MAE: 0.4736988047724265
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: solute_pure_2_Chemical_potential
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 8
+    Best inner MAE: 0.4790900214847798
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATS5m
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 7
+    Best inner MAE: 0.4834582074027615
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: MLFER_S
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 6
+    Best inner MAE: 0.4799643657136913
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: solute_pure_2_Log10_pressure
+    Pruning: CrippenLogP
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 5
+    Best inner MAE: 0.4889065867776172
+ Calculating feature importance with fitted model...
+ Feature importance calculated. Top feature: ln_gamma_water
+    Pruning: ATSC4c
+
+=== OUTER FOLD 5/5 ===
+  Feature count: 4
+    Best inner MAE: 0.49952283260157904
+    [min]  24 descriptors | inner MAE 0.4262 | outer MAE 0.4880  RMSE 0.7155  R2 0.8858
+    [1se]  12 descriptors | inner MAE 0.4486 | outer MAE 0.4992  RMSE 0.7222  R2 0.8836
+
+--- Fold 5 Final Result (primary rule: 1se; SE at minimum = 0.0244) ---
+    Selected features (12): ['sig5', 'ln_gamma_water', 'solute_pure_2_Chemical_potential', 'solute_pure_2_Log10_pressure', 'ATS5m', 'ATSC4c', 'ATSC3e', 'VP-3', 'CrippenLogP', 'ETA_EtaP_F', 'MLFER_S', 'piPC4']
+    Final Outer MAE : 0.4992
+    Final Outer R²  : 0.8836
+Checkpoint saved: ESOL-COSMOPaDEL_w55_rep3_lgbm/dooit2_checkpoint_seed1003.pkl
+
+DOOIT2 run completed.
+Number of completed folds: 5
+   repeat  ...                                      best_features
+0       3  ...  H_int, sig3, sig5, ln_gamma_water, ΔH_MF_wet_o...
+1       3  ...  mu_compound, H_vdW, sig5, Hb_acc4, ln_gamma_wa...
+2       3  ...  HBD1, H_int, H_vdW, sig3, sig5, ln_gamma_water...
+3       3  ...  H_vdW, sig3, sig5, ln_gamma_water, ln_gamma_we...
+4       3  ...  sig5, ln_gamma_water, solute_pure_2_Chemical_p...
+
+[5 rows x 22 columns]
+
+DOOIT2 PERFORMANCE (per outer fold, primary rule)
+Mean MAE: 0.45690790126530223
+Std MAE : 0.0722973669921313
+Min MAE : 0.3472650418213228
+Max MAE : 0.5403402919893998
+Pooled RMSE: 0.6636595398365567
+POOLED [min]  MAE 0.4466  RMSE 0.6521  R2 0.9031  descriptors 57.6
+POOLED [1se]  MAE 0.4579  RMSE 0.6637  R2 0.8996  descriptors 23.0
+
+GLOBAL MODEL METRICS (pooled out-of-fold, primary rule)
+MAE: 0.4578748088830894
+R² : 0.8996416168707754
+                           feature  selection_count  selection_frequency
+2                             sig5                5                  1.0
+3                   ln_gamma_water                5                  1.0
+37                           piPC4                4                  0.8
+32                     CrippenLogP                4                  0.8
+9                      ETA_Shape_Y                4                  0.8
+..                             ...              ...                  ...
+38                            HBD1                1                  0.2
+39  ΔH_glt_wet_octanol_minus_water                1                  0.2
+40                          AATS4m                1                  0.2
+41                          ATSC1e                1                  0.2
+67                         MLFER_S                1                  0.2
+
+[68 rows x 3 columns]
+=== RUN END 2026-11-26T17:29:50.657320 ===
