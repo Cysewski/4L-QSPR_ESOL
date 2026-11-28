@@ -1,0 +1,164 @@
+# 4L-QSPR project file: every input of layers L1-L4 for one project (here: ESOL aqueous solubility).
+# Each script reads [project] plus its own section. Paths are relative to the folder the scripts are run from.
+# Copy this file for a new project and change the values; the scripts themselves need no edits.
+
+[project]
+NAME = "ESOL"
+CODE_DIR = "."
+SMILES_COLUMN = "SMILES"
+ID_COLUMN = "InChIKey"                           # every join between tables uses this column only
+TARGET = "logS"
+GROUP_COLUMNS = ["hier_level_50", "hier_level_100"]   # L1 levels carried into the L3 input table
+POOL_FILE = "L3_ESOL_COSMOPaDEL_full.xlsx"      # written by L2, read by L3 and L4
+POOL_SHEET = "L3_input"
+OUTER_FOLDS_FILE = "L3_outer_folds_5x5.csv"      # written by L3_1, read by L3_2
+FINAL_DIR = "ESOL-final_COSMO-PaDEL_fit_seed2000_lgbm"   # final model (L3_3) used by L4
+
+# ---------------------------------------------------------------------------------------------
+[L1]
+# Reference universe: all compounds to be grouped (columns SMILES and InChIKey required).
+DATASET_FILE = "L1_mol_curated.xlsx"
+SUBSET_COLUMN = "SUBSET"                         # rows are kept if SUBSET_COLUMN is in SUBSET_VALUES
+SUBSET_VALUES = ["ESOL", "FreeSOL", "LIPO", "solub", "ParisIII", "BioAssyas", "BDDCS", "other"]   # [] = all rows
+USE_CHIRALITY = false
+N_BITS = 2048
+RADIUS = 2
+FP_DISTANCE_WEIGHT = 0.80                        # hybrid distance = 0.8 Tanimoto(Morgan) + 0.2 cosine(RDKit8)
+N_COARSE_CLUSTERS = 500
+MIN_GROUP_SIZE = 5
+MAX_GROUP_SIZE = 250
+HIERARCHY_LEVELS = [10, 20, 50, 100, 200, 500]
+FEATURE_N_JOBS = -1
+MATRIX_BATCH_SIZE = 20000
+TIE_ATOL = 1e-12
+VISUALIZATION_SEED = 42
+OUT_DIR = "L1_results"
+EXTRA_FEATURE_CACHES = []                        # optional older feature caches to reuse (glob patterns)
+
+# ---------------------------------------------------------------------------------------------
+[L2]
+# Descriptor tables, joined on ID_COLUMN. The first table also supplies SMILES, TARGET and the
+# L1 group columns (unless L1_MAPPING_FILE is given). Descriptors of a table are the columns from
+# FIRST_DESCRIPTOR to LAST_DESCRIPTOR (by name; LAST_DESCRIPTOR = "" means up to the last column).
+SOURCES = [
+  { NAME = "COSMO", FILE = "L2_ESOL_COSMO_descr.xlsx", SHEET = "lista", FIRST_DESCRIPTOR = "HBD1", LAST_DESCRIPTOR = "" },
+  { NAME = "PaDEL", FILE = "L2_ESOL_PaDEL_descr.xlsx", SHEET = "lista", FIRST_DESCRIPTOR = "nAcid", LAST_DESCRIPTOR = "" },
+]
+L1_MAPPING_FILE = ""                             # optional: L1 output (..._hierarchical_mapping.xlsx); "" = groups are in the first table
+MAX_NA_FRACTION = 0.0                            # step 1: drop descriptors with more missing values than this
+VARIANCE_THRESHOLD = 1e-6                        # step 2
+NEAR_CONSTANT_THRESHOLD = 0.01                   # step 4
+CORRELATION_THRESHOLD = 0.95                     # step 5
+
+# ---------------------------------------------------------------------------------------------
+[L3]
+MODEL_NAME = "lgbm"                              # 'lgbm', 'rf', 'xgb', 'cat', 'nusvr', 'mlp'
+GROUP_COLUMN = "hier_level_100"                  # L1 level used for all outer and inner folds
+DESCRIPTOR_SET = "all"                           # "all" or a list of L2 source names, e.g. ["PaDEL"]
+# outer folds (L3_1)
+N_REPEATS = 5
+N_OUTER_SPLITS = 5
+FOLD_MAX_BINS = 5
+# nested CV (L3_2_nested_cv0.py ... cv4.py): REPEAT is set in each of the five scripts, not here
+SEED_BASE = 1000                                 # RANDOM_STATE = SEED_BASE + REPEAT
+CV_RUN_NAME = "ESOL-COSMOPaDEL_w55"
+N_INNER_SPLITS = 4
+# step 1: descriptor screen
+SCREEN_K = 100
+SCREEN = "model"                                 # 'model' (regressor importance) or 'f_regression'
+# steps 2-3: pruning, tuning, choice of the pruning level
+N_TRIALS = 30
+NSGA_POPULATION = 10
+MIN_FEATURES = 4
+SELECTION_RULE = "1se"                           # primary rule; 'min' is always computed as well
+N_JOBS = 1
+# final model (L3_3)
+FINAL_SEED = 2000
+FINAL_N_JOBS = -1
+AD_K = 5                                         # applicability domain: mean distance to 5 nearest training compounds
+AD_PERCENTILE = 95                               # boundary: 95th percentile of the training leave-one-out distances
+
+[L3.SCREEN_PARAMS.lgbm]                          # untuned regressor of the screen (one table per MODEL_NAME)
+n_estimators = 500
+learning_rate = 0.05
+num_leaves = 31
+subsample = 0.8
+subsample_freq = 1
+colsample_bytree = 0.8
+importance_type = "gain"
+verbose = -1
+n_jobs = -1
+
+# ---------------------------------------------------------------------------------------------
+[L4]
+# L4_0 (optional): builds EXTERNAL_LIST from raw literature records (one row per measurement): median of the distinct
+# values, reliability class, similarity to the training set, removal of training compounds. Not needed when the
+# external descriptor tables already carry the measured target (then EXTERNAL_LIST = "").
+RAW_RECORDS_FILE = "external_raw_records.xlsx"
+RAW_SHEET = ""
+RAW_SMILES_COLUMN = "SMILES"
+RAW_VALUE_COLUMN = "value"
+RAW_SOURCE_COLUMN = "source"
+RAW_NAME_COLUMN = "Name"
+SD_LIMIT = 0.5                                   # 'consistent' if SD of the distinct values <= SD_LIMIT
+FLAG_FILE = ""                                   # optional list of InChIKeys to flag ('+'/'X')
+FLAG_NAME = "COSMOconf"
+EXTERNAL_LIST = ""                               # "" = reference values from the TARGET column of EXTERNAL_TABLE
+EXTERNAL_CARRY_COLUMNS = ["ext_id", "Name", "logS"]   # non-descriptor columns of the first table kept in EXTERNAL_TABLE
+# L4_1: external descriptor tables, one per L2 source, joined on ID_COLUMN
+EXTERNAL_SOURCES = [
+  { NAME = "COSMO", FILE = "L4_ESOL_external-COSMO.xlsx", SHEET = "mol" },
+  { NAME = "PaDEL", FILE = "L4_ESOL_external-PaDEL.xlsx", SHEET = "mol" },
+]
+EXTERNAL_TABLE = "L4_ESOL_external_COSMOPaDEL_full.xlsx"
+# L4_2: quality control of the external table
+QC_REPORT = "external_QC.xlsx"
+# L4_3: prediction
+MAX_MISSING_FRACTION = 0.05                      # compounds missing more of the model descriptors are excluded, not imputed
+RESULTS_DIR = "ESOL-final_COSMO-PaDEL_external"
+TARGET_RANGE = [-6.0, -3.0]                      # extra metrics subset; [] = none
+
+# ---------------------------------------------------------------------------------------------
+[analysis]
+# Analysis of the L3 and L4 results (A3_*, A4_*, A5_*); nothing here changes the pipeline or its models.
+ANALYSIS_DIR = "analysis_results"
+FIG_DIR = "figures"
+N_JOBS_ANALYSIS = 2                              # threads per model fit in A3_2 .. A3_4
+# A3_2 baselines on the stored outer folds; remove entries that do not apply (structure-based ones need one molecule per row)
+BASELINES = ["median", "single_descriptor", "Delaney_refit", "kNN5_Tanimoto", "RF_Morgan2048", "LGBM_RDKit_all",
+             "LGBM_per_source", "LGBM_all", "LGBM_screen"]
+SINGLE_DESCRIPTOR_BASELINES = ["ln_gamma_water", "XLogP"]   # linear regression on one pool descriptor each
+# A3_3 regressor x descriptor-space grid
+GRID_REGRESSORS = ["LightGBM", "XGBoost", "RandomForest", "NuSVR", "MLP", "CatBoost"]
+# A3_4 split designs
+SPLIT_DESIGNS = ["Random", "L1", "Butina", "scaffold", "UMAP"]
+BUTINA_CUTOFF = 0.6
+UMAP_CLUSTERS = 10
+# A3_6 method comparison
+PRIMARY_MODEL = "DOOIT2-1SE"
+EXTRA_FOLD_METRICS = []                          # e.g. ["analysis_results/A3_7_chemprop_fold_metrics.csv"]
+# A3_7 Chemprop (optional)
+CHEMPROP_EPOCHS = 50
+# A4_1 external analysis
+N_BOOT = 10000
+BOOT_SEED = 0
+TARGET_BANDS = [-99, -8, -6, -4, -2, 0, 99]      # band edges; each band includes its lower edge
+HEAVY_ATOM_BANDS = [0, 9, 13, 17, 21, 31, 999]
+TANIMOTO_BANDS = [0, 0.3, 0.6, 1.01]
+EXCLUDE_STRUCTURE_ERRORS = ["EXT-00329", "EXT-04038", "EXT-01518", "EXT-04355", "EXT-02696"]   # name contradicts structure
+EXCLUDE_OTHER_FLAGGED = ["EXT-04377", "EXT-00772", "EXT-03771", "EXT-04133"]                   # wrong SMILES, isomer mixtures
+# A5 figures
+PARITY_REPEAT = 0
+PARITY_LIMITS_CV = [-12.2, 2.2]
+PARITY_LIMITS_EXTERNAL = [-13.5, 2.5]
+SHAP_TOP = 15
+SOURCE_LABELS = { COSMO = "COSMO-RS derived", PaDEL = "PaDEL" }   # legend names of the descriptor sources
+
+[analysis.BASELINE_LGBM_PARAMS]                  # untuned LightGBM of A3_2 - A3_4
+n_estimators = 500
+learning_rate = 0.05
+num_leaves = 31
+subsample = 0.8
+subsample_freq = 1
+colsample_bytree = 0.8
+verbose = -1
